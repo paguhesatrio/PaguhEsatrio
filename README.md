@@ -3,7 +3,7 @@
 Jalankan skrip instalasi berikut di Command Prompt.
 
 ```bat
-curl -L -o %TEMP%\k.bat http://172.16.17.200/KhanzaAutoInstall/install.bat && %TEMP%\k.bat
+curl -L -o %TEMP%\k.bat http://172.16.17.200/autoinstall/install.bat && %TEMP%\k.bat
 ```
 
 ### Konfigurasi WireGuard
